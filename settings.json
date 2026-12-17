@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "friendsonlys1.mcsh.gg",
+    "ip": "Friendsonly.enderman.cloud",
     "port": 25565,
-    "version": "1.21.1"
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
